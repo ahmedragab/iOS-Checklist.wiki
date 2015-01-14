@@ -24,6 +24,7 @@
 	4. Developer should obtain a strong (__strong, __block) reference to objects that he wants to own.
 	5. Any local variable/pointer used inside an Objective-C block for a read-operation is captured as a copy by the same storage modifier and its lifetime is the lifetime of the block object. NO need for a developer to own them inside the block.
 	6. Any global variable used inside a block or a local variable/pointer used for write-operation. Developer should own it by __block or __strong storage modifier.
+
 4. Developer should analyze his code by Xcode static analyzer.
 5. Developer should profile the app using instruments (allocation, leaks, CPU). If he observes a memory leak, he can use the details panel of leaks instrument.
 6. Developer should avoid retain cycles by not to let an object to have a strong reference direct or indirect to another object that already have one to it.
@@ -96,6 +97,7 @@
 58. Developer should try to guarantee uniqueness of all identifiers.
 59. Developer should made appropriate use of logging.
 60. Developer should handle cases like
+
 	+ Incoming Call
 	+ Text message
 	+ Other app notifications
@@ -107,4 +109,5 @@
 	+ Intermittent connectivity
 	+ Home screen jump
 	+ Sleep mode
+
 61. Developer should consider localization and time zone changes.  
