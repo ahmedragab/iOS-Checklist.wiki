@@ -95,16 +95,16 @@
 57. Developer should enforce preconditions in functions unless he have a good reason not to.
 58. Developer should try to guarantee uniqueness of all identifiers.
 59. Developer should made appropriate use of logging.
-60. Developer should handle cases like
+60- Developer should handle cases like
 	+ Incoming Call
 	+ Text message
 	+ Other app notifications
 	+ Storage low
 	+ Battery low
 	+ Battery dead
-        + No storage
+	+ No storage
 	+ Airplane mode
 	+ Intermittent connectivity
 	+ Home screen jump
 	+ Sleep mode
-61. Developer should consider localization and time zone changes. 
+61- Developer should consider localization and time zone changes.  
