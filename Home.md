@@ -69,7 +69,7 @@
 
 ## Security
 
-39. Developer should decide which security model to follow synchronous or asynchronous.
+39. Developer should decide which security model to follow symmetric or asymmetric.
 40. Developer should avoid JSON injection and SQL injection.
 41. Developer should store small private data/credentials of the user in Keychain and any sensitive big data encrypted/protected on disk.
 42. Developer should avoid using HTTP GET if possible.
